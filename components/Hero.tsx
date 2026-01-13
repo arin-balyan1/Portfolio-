@@ -28,7 +28,7 @@ export default function Hero() {
                     <Link href="#contact" className="btn secondary">Contact Me</Link>
                 </div>
                 <div className="flex justify-center gap-8">
-                    <a href="#" target="_blank" className="text-[#a0a0a0] text-2xl hover:text-[#00f2ff] hover:-translate-y-1 transition-all"><i className="fab fa-github"></i></a>
+                    <a href="https://github.com/arin-balyan1" target="_blank" className="text-[#a0a0a0] text-2xl hover:text-[#00f2ff] hover:-translate-y-1 transition-all"><i className="fab fa-github"></i></a>
                     <a href="https://linkedin.com/in/arin-balyan-794748214" target="_blank" className="text-[#a0a0a0] text-2xl hover:text-[#00f2ff] hover:-translate-y-1 transition-all"><i className="fab fa-linkedin"></i></a>
                     <a href="mailto:arinbalyan2003@gmail.com" target="_blank" className="text-[#a0a0a0] text-2xl hover:text-[#00f2ff] hover:-translate-y-1 transition-all"><i className="fas fa-envelope"></i></a>
                     <a href="#" target="_blank" className="text-[#a0a0a0] text-2xl hover:text-[#00f2ff] hover:-translate-y-1 transition-all"><i className="fab fa-twitter"></i></a>
