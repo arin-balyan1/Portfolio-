@@ -6,6 +6,7 @@ import Projects from "@/components/Projects";
 import Skills from "@/components/Skills";
 import Honors from "@/components/Honors";
 import Contact from "@/components/Contact";
+import Resume from "@/components/Resume";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -18,6 +19,7 @@ export default function Home() {
             <Projects />
             <Skills />
             <Honors />
+            <Resume />
             <Contact />
             <Footer />
         </main>

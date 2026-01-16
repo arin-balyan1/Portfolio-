@@ -14,7 +14,7 @@ export default function Navbar() {
 
             {/* Desktop Menu */}
             <ul className="hidden md:flex gap-10 list-none">
-                {['Home', 'About', 'Experience', 'Projects', 'Skills', 'Contact'].map((item) => (
+                {['Home', 'About', 'Experience', 'Projects', 'Skills', 'Resume', 'Contact'].map((item) => (
                     <li key={item}>
                         <Link
                             href={`#${item.toLowerCase()}`}
@@ -37,7 +37,7 @@ export default function Navbar() {
 
             {/* Mobile Menu */}
             <ul className={`absolute right-0 top-[70px] w-full bg-[#050505] flex flex-col items-center gap-8 py-8 transition-transform duration-300 md:hidden ${isOpen ? 'translate-y-0' : '-translate-y-[150%]'}`}>
-                {['Home', 'About', 'Experience', 'Projects', 'Skills', 'Contact'].map((item) => (
+                {['Home', 'About', 'Experience', 'Projects', 'Skills', 'Resume', 'Contact'].map((item) => (
                     <li key={item}>
                         <Link
                             href={`#${item.toLowerCase()}`}
